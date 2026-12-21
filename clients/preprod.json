@@ -1,0 +1,16 @@
+{
+  "client_id": "https://deeplogicagent.github.io/clients/preprod.json",
+  "client_name": "DeepLogic",
+  "client_uri": "https://app.preprod.deeplogic.dev",
+  "redirect_uris": [
+    "https://app.preprod.deeplogic.dev/api/v1/vault/connectors/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
